@@ -1,0 +1,11 @@
+indicator_code,indicator,azerbaijan,neighbour_median,neighbours_n,gap,gap_pct
+BX.KLT.DINV.WD.GD.ZS,"Foreign direct investment, net inflows",0.35,2.1,4,-1.75,-83.34
+NY.GDP.MKTP.KD.ZG,GDP growth,1.35,5.71,4,-4.35,-76.27
+NV.IND.TOTL.ZS,"Industry, value added",45.84,29.67,4,16.17,54.51
+NE.EXP.GNFS.ZS,Exports,49.0,33.28,4,15.71,47.22
+NE.GDI.TOTL.ZS,Gross capital formation,17.74,30.59,4,-12.85,-42.0
+NV.SRV.TOTL.ZS,"Services, value added",39.76,55.35,4,-15.59,-28.17
+SE.XPD.TOTL.GD.ZS,Education expenditure,3.66,4.86,3,-1.2,-24.76
+SH.XPD.CHEX.GD.ZS,Health expenditure,4.27,5.51,4,-1.24,-22.47
+NV.AGR.TOTL.ZS,"Agriculture, value added",5.51,6.2,4,-0.69,-11.16
+NE.IMP.GNFS.ZS,Imports,34.54,36.78,4,-2.24,-6.09
